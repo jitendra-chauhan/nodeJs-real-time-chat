@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.ts",
   "scripts": {
-    "start": "ts-node ./src/index.ts",
+    "start": "node init && ts-node ./src/index.ts",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "",
@@ -26,6 +26,7 @@
     "joi": "^17.6.0",
     "joi-oid": "^1.1.2",
     "mongodb": "^3.6.9",
+    "node-fetch": "^3.3.2",
     "rimraf": "^3.0.2",
     "socket.io": "^4.4.1",
     "winston": "^3.6.0"
